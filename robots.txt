@@ -1,0 +1,8 @@
+# PREVIEW: noindex,nofollow is present on every HTML page.
+# Googlebot must be able to read noindex. Other crawlers remain disallowed.
+# GitHub project Pages uses the host-root robots.txt, not this subdirectory file.
+User-agent: Googlebot
+Allow: /
+
+User-agent: *
+Disallow: /
